@@ -32,7 +32,7 @@ jobs:
           command: |
             # Explicitly define your owner and repo to prevent space/formatting errors
             GH_OWNER="digitalreachinsight"
-            REPO_NAME="php-fpm-nginx-docker"
+            REPO_NAME="mariadb-docker"
             
             IMAGE_BASE="ghcr.io/$GH_OWNER/$REPO_NAME"
             
